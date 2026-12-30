@@ -9,6 +9,8 @@
 
 Daily Journal is a Java Swing application that allows users to create and manage daily journal entries. The application provides a user-friendly interface for writing, editing, and deleting journal entries. Users can also view their entries in a list format, making it easy to navigate through past entries.
 
+![The main window with sample entries: a year overview grid above the list of recent entries](docs/screenshot.png)
+
 ## Features
 
 Journal Entry Management:
@@ -34,7 +36,8 @@ Unified Filtering:
 
 Password Protection:
 - A password lock prompts the user on startup.
-- The password is stored securely (hashed, e.g. in password.json), with an option to set a new password if needed.
+- The password is stored as a salted PBKDF2 hash in `password.json`, with an option to set a new password if needed.
+- The password locks the app, not the data. Entries are saved as plain text in `journal_entries.json`, so anyone who can open that file can read them.
 
 ## To run:
 
@@ -47,3 +50,9 @@ Alternatively, run:
 2. `java -cp bin JournalApp`
 
 If using an IDE such as VSCode, you can also run `JournalApp.java` directly.
+
+You need a JDK, version 8 or newer. The app saves its files in the folder you run it from.
+
+## Tests
+
+With JDK 11 or newer and Maven installed, run `mvn test`.
