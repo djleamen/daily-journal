@@ -9,7 +9,7 @@
 
 Daily Journal is a Java Swing application that allows users to create and manage daily journal entries. The application provides a user-friendly interface for writing, editing, and deleting journal entries. Users can also view their entries in a list format, making it easy to navigate through past entries.
 
-![The main window with sample entries: a year overview grid above the list of recent entries](docs/screenshot.png)
+![Daily Journal, with the year overview grid above the list of entries](docs/daily-journal.png)
 
 ## Features
 
